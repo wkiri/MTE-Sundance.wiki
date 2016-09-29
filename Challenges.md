@@ -5,7 +5,11 @@ Information extraction challenges of the MTE (planetary science text) domain and
 * Use "space period" (" .") to terminate sentences or fragments to improve Sundance's ability to parse the text
 
 ## Term extraction
-* Adjectives like "potassic" or "Fe-rich"
+* How best to handle adjectives like "potassic" or "Fe-rich"?  What do we want to extract?
+* LPSC 2016 Abstract #2397: "Fm" used as abbreviation for "Formation" (this is even spelled out in the first usage as "Murray Fm (Formation)").  It does not mean the chemical symbol Fm.
+* LPSC 2016 Abstract #2397: "Mbr" is an abbreviation for Member.  
+* LPSC 2015 Abstract #1901: Target Moenkopi misspelled as Meonkopi.  Elsewhere in the same document, Moenkopi is spelled correctly.  Also, Windjana misspelled as Winjana. 
 
 ## Relationship extraction
 * Relationships of interest (e.g., "contains") can cross sentences
+
